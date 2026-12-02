@@ -1,0 +1,62 @@
+name: Publish portfolio to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Check for the complete site archive
+        id: archive
+        shell: bash
+        run: |
+          if [ -f "maria_volkova_github_pages_ready.zip" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "The complete site archive has not been uploaded yet. Deployment is skipped."
+          fi
+
+      - name: Configure GitHub Pages
+        if: steps.archive.outputs.ready == 'true'
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Build site
+        if: steps.archive.outputs.ready == 'true'
+        run: |
+          mkdir -p public
+          unzip -q maria_volkova_github_pages_ready.zip -d public
+          test -s public/index.html
+          test -s public/other-projects.html
+          test -s public/image-films.html
+          test -d public/assets/desktop
+          test -d public/assets/mobile
+          touch public/.nojekyll
+
+      - name: Upload Pages artifact
+        if: steps.archive.outputs.ready == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+      - name: Deploy to GitHub Pages
+        if: steps.archive.outputs.ready == 'true'
+        id: deployment
+        uses: actions/deploy-pages@v4
