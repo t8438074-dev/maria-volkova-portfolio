@@ -1,10 +1,14 @@
 name: Publish portfolio to GitHub Pages
 
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
+  actions: read
   contents: read
+  deployments: write
   pages: write
   id-token: write
 
