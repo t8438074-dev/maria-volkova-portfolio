@@ -6,14 +6,10 @@ on:
   workflow_dispatch:
 
 permissions:
-  actions: read
-  contents: read
-  deployments: write
-  pages: write
-  id-token: write
+  contents: write
 
 concurrency:
-  group: github-pages
+  group: publish-portfolio
   cancel-in-progress: true
 
 jobs:
@@ -23,24 +19,11 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Check for the complete site archive
-        id: archive
+      - name: Build site from uploaded archive
         shell: bash
         run: |
-          if [ -f "maria_volkova_github_pages_ready.zip" ]; then
-            echo "ready=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "ready=false" >> "$GITHUB_OUTPUT"
-            echo "The complete site archive has not been uploaded yet. Deployment is skipped."
-          fi
-
-      - name: Configure GitHub Pages
-        if: steps.archive.outputs.ready == 'true'
-        uses: actions/configure-pages@v5
-
-      - name: Build site
-        if: steps.archive.outputs.ready == 'true'
-        run: |
+          set -euo pipefail
+          test -s maria_volkova_github_pages_ready.zip
           mkdir -p public
           unzip -q maria_volkova_github_pages_ready.zip -d public
           test -s public/index.html
@@ -49,14 +32,14 @@ jobs:
           test -d public/assets/desktop
           test -d public/assets/mobile
           touch public/.nojekyll
+          echo "Site files ready:"
+          find public -maxdepth 2 -type f | sort | head -80
 
-      - name: Upload Pages artifact
-        if: steps.archive.outputs.ready == 'true'
-        uses: actions/upload-pages-artifact@v3
+      - name: Publish to gh-pages branch
+        uses: peaceiris/actions-gh-pages@v4
         with:
-          path: public
-
-      - name: Deploy to GitHub Pages
-        if: steps.archive.outputs.ready == 'true'
-        id: deployment
-        uses: actions/deploy-pages@v4
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./public
+          publish_branch: gh-pages
+          force_orphan: true
+          enable_jekyll: false
