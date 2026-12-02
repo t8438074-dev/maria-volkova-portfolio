@@ -1,8 +1,6 @@
 name: Publish portfolio to GitHub Pages
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -35,7 +33,6 @@ jobs:
       - name: Configure GitHub Pages
         if: steps.archive.outputs.ready == 'true'
         uses: actions/configure-pages@v5
-        with:
 
       - name: Build site
         if: steps.archive.outputs.ready == 'true'
