@@ -15,24 +15,45 @@
 @media (min-width:1500px){.hero{min-height:600px}.film-card{height:285px}.image-films{margin-top:20px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
 
-/* Responsive project thumbnails: one optimized sprite sheet */
-.project-sprite{background-image:url('assets/project-sprite.webp');background-repeat:no-repeat;background-size:300% 400%;}
-.sprite-01{background-position:0 0}
-.sprite-02{background-position:50% 0}
-.sprite-03{background-position:100% 0}
-.sprite-04{background-position:0 33.3333%}
-.sprite-05{background-position:50% 33.3333%}
-.sprite-06{background-position:100% 33.3333%}
-.sprite-07{background-position:0 66.6667%}
-.sprite-08{background-position:50% 66.6667%}
-.sprite-09{background-position:100% 66.6667%}
-.sprite-10{background-position:0 100%}
-.sprite-11{background-position:50% 100%}
-.sprite-12{background-position:100% 100%}
-.film-card>.film-card-sprite{position:absolute;z-index:-2;inset:0}
+
+/* Project stills use individual optimized files: no missing sprite sheet, no image filters */
+.project-sprite{display:block;background-repeat:no-repeat!important;background-position:center!important;background-size:cover!important;filter:none!important;opacity:1!important}
+.sprite-01{background-image:url('assets/desktop/01-most-desktop.webp')!important}
+.sprite-02{background-image:url('assets/desktop/02-academy-desktop.webp')!important}
+.sprite-03{background-image:url('assets/desktop/03-lev-golitsyn-desktop.webp')!important}
+.sprite-04{background-image:url('assets/desktop/04-lavna-desktop.webp')!important}
+.sprite-05{background-image:url('assets/desktop/05-igora-vtb-desktop.webp')!important}
+.sprite-06{background-image:url('assets/desktop/06-brodsky-desktop.webp')!important}
+.sprite-07{background-image:url('assets/desktop/07-kuindzhi-desktop.webp')!important}
+.sprite-08{background-image:url('assets/desktop/08-chistyakov-desktop.webp')!important}
+.sprite-09{background-image:url('assets/desktop/09-penaty-jazz-desktop.webp')!important}
+.sprite-10{background-image:url('assets/desktop/10-erarta-desktop.webp')!important}
+.sprite-11{background-image:url('assets/desktop/11-starline-desktop.webp')!important}
+.sprite-12{background-image:url('assets/desktop/12-doroga-2025-desktop.webp')!important}
+.project-sprite.sprite-07{background-image:url('assets/kuindzhi-room.webp')!important}
+.project-sprite.sprite-10{background-image:url('assets/erarta-labels.webp')!important}
 .image-film-sprite{display:block;aspect-ratio:2.05/1;overflow:hidden;border-radius:6px}
 .image-film-teaser>.teaser-sprite{display:block;width:118px;height:70px;border-radius:6px}
-.sub-card .sub-picture{display:block;aspect-ratio:16/9;overflow:hidden;background-color:#0f2730}
+.sub-card .sub-picture{display:block;width:100%;aspect-ratio:16/9;overflow:hidden;background-color:#0f2730;filter:none!important}
+.project-title-line{display:block;white-space:nowrap}
+.nowrap{white-space:nowrap}
+@media(max-width:760px){
+.project-sprite.sprite-01{background-image:url('assets/mobile/01-most-mobile.webp')!important}
+.project-sprite.sprite-02{background-image:url('assets/mobile/02-academy-mobile.webp')!important}
+.project-sprite.sprite-03{background-image:url('assets/mobile/03-lev-golitsyn-mobile.webp')!important}
+.project-sprite.sprite-04{background-image:url('assets/mobile/04-lavna-mobile.webp')!important}
+.project-sprite.sprite-05{background-image:url('assets/mobile/05-igora-vtb-mobile.webp')!important}
+.project-sprite.sprite-06{background-image:url('assets/mobile/06-brodsky-mobile.webp')!important}
+.project-sprite.sprite-07{background-image:url('assets/mobile/07-kuindzhi-mobile.webp')!important}
+.project-sprite.sprite-08{background-image:url('assets/mobile/08-chistyakov-mobile.webp')!important}
+.project-sprite.sprite-09{background-image:url('assets/mobile/09-penaty-jazz-mobile.webp')!important}
+.project-sprite.sprite-10{background-image:url('assets/mobile/10-erarta-mobile.webp')!important}
+.project-sprite.sprite-11{background-image:url('assets/mobile/11-starline-mobile.webp')!important}
+.project-sprite.sprite-12{background-image:url('assets/mobile/12-doroga-2025-mobile.webp')!important}
+.project-sprite.sprite-07{background-image:url('assets/kuindzhi-room.webp')!important}
+.project-sprite.sprite-10{background-image:url('assets/erarta-labels.webp')!important}
+}
+
 
 /* Kinescope modal player */
 .video-modal{position:fixed;inset:0;z-index:1000;display:none;align-items:center;justify-content:center;padding:clamp(12px,3vw,40px);background:rgba(5,18,16,.88);backdrop-filter:blur(7px)}
@@ -43,17 +64,20 @@
 .video-modal-close{position:absolute;right:0;top:-48px;width:38px;height:38px;display:grid;place-items:center;border:1px solid rgba(246,241,232,.55);border-radius:50%;background:rgba(13,53,46,.7);color:#f6f1e8;font-size:25px;line-height:1;cursor:pointer}
 .video-modal-close:hover{background:#f6f1e8;color:#0d352e}
 body.video-open{overflow:hidden}
-.sub-card .watch{display:inline-flex;align-items:center;justify-content:center;min-height:36px;margin-top:16px;padding:0 15px;border:1px solid rgba(230,179,148,.78);border-radius:999px;font-size:11px;letter-spacing:.02em;text-transform:none!important;color:#e6b394;transition:background .2s ease,color .2s ease,border-color .2s ease}.sub-card:hover .watch{background:#f6f1e8;color:#0d352e;border-color:#f6f1e8}@media(max-width:760px){.sub-card .watch{min-height:32px;margin-top:12px;padding:0 13px;font-size:10px}}
 @media(max-width:600px){.video-modal{padding:10px}.video-frame{border-radius:8px}.video-modal-close{top:-46px;width:36px;height:36px}}
 
 
-.project-sprite.sprite-07{background-image:url('assets/kuindzhi-room.webp');background-size:cover;background-position:center}
-.project-sprite.sprite-10{background-image:url('assets/erarta-labels.webp');background-size:cover;background-position:center}
+.sub-card-copy{gap:0}
+.sub-card h2{max-width:100%;line-height:1.08}
+.sub-card .watch{display:inline-flex;align-items:center;justify-content:center;min-height:36px;margin-top:17px;padding:0 15px;border:1px solid rgba(230,179,148,.78);border-radius:999px;font-size:11px;letter-spacing:.02em;text-transform:none!important;color:#e6b394;transition:background .2s ease,color .2s ease,border-color .2s ease}
+.sub-card:hover .watch{background:#f6f1e8;color:#0d352e;border-color:#f6f1e8}
+@media(max-width:760px){.sub-card .watch{min-height:32px;margin-top:14px;padding:0 13px;font-size:10px}}
+
 </style></head><body><main class="subpage"><nav class="subpage-head"><span class="identity-name">Мария Волкова · Портфолио</span><a class="back-link" href="index.html">← На главную</a></nav><header class="page-title"><h1>Другие проекты</h1></header><section class="sub-grid">
-<a class="sub-card" href="https://kinescope.io/rqk6cQPyv8swV91vC6HeuD" data-video-id="rqk6cQPyv8swV91vC6HeuD"><div class="project-sprite sprite-11 sub-picture" role="img" aria-label="Смартфон с интерфейсом умного комфорта StarLine и 3D-персонаж"></div><div class="sub-card-copy"><span class="sub-card-number">01</span><h2>«Умный комфорт» StarLine</h2><p>«Frame bureau»</p><span class="watch">Смотреть</span></div></a>
-<a class="sub-card" href="https://kinescope.io/5uPzRdGGHUby8i2DJUJHnu" data-video-id="5uPzRdGGHUby8i2DJUJHnu"><div class="project-sprite sprite-09 sub-picture" role="img" aria-label="Заставка фестиваля «Пенаты Jazz»"></div><div class="sub-card-copy"><span class="sub-card-number">02</span><h2>«Пенаты Jazz»</h2><p>«Музей Академии художеств»</p><span class="watch">Смотреть</span></div></a>
-<a class="sub-card" href="https://kinescope.io/nijGVNzp4HhbpZVCWGBpjB" data-video-id="nijGVNzp4HhbpZVCWGBpjB"><div class="project-sprite sprite-10 sub-picture" role="img" aria-label="Выставочные стенды с этикетками проекта «Охлаждённое до совершенства»"></div><div class="sub-card-copy"><span class="sub-card-number">03</span><h2>«Охлаждённое до совершенства»</h2><p>«Frame Bureau»</p><span class="watch">Смотреть</span></div></a>
-<a class="sub-card road" href="https://kinescope.io/vHtQAx8wRU3jbJXSw66r5n" data-video-id="vHtQAx8wRU3jbJXSw66r5n"><div class="project-sprite sprite-12 sub-picture" role="img" aria-label="Панорамная карта России из ролика выставки «Дорога 2025»"></div><div class="sub-card-copy"><span class="sub-card-number">04</span><h2>Международная выставка «Дорога 2025»</h2><p>«Центр актуальной документалистики»</p><span class="watch">Смотреть</span></div></a>
+<a class="sub-card" href="https://kinescope.io/5uPzRdGGHUby8i2DJUJHnu" data-video-id="5uPzRdGGHUby8i2DJUJHnu"><div class="project-sprite sprite-09 sub-picture" role="img" aria-label="Заставка фестиваля «Пенаты Jazz»"></div><div class="sub-card-copy"><span class="sub-card-number">01</span><h2>«Пенаты Jazz»</h2><p>Музей Академии художеств</p><span class="watch">Смотреть</span></div></a>
+<a class="sub-card" href="https://kinescope.io/nijGVNzp4HhbpZVCWGBpjB" data-video-id="nijGVNzp4HhbpZVCWGBpjB"><div class="project-sprite sprite-10 sub-picture" role="img" aria-label="Выставочные стенды с этикетками проекта «Охлаждённое до совершенства»"></div><div class="sub-card-copy"><span class="sub-card-number">02</span><h2>«Охлаждённое до совершенства»</h2><p>Frame Bureau</p><span class="watch">Смотреть</span></div></a>
+<a class="sub-card" href="https://kinescope.io/rqk6cQPyv8swV91vC6HeuD" data-video-id="rqk6cQPyv8swV91vC6HeuD"><div class="project-sprite sprite-11 sub-picture" role="img" aria-label="Смартфон с интерфейсом умного комфорта StarLine и 3D-персонаж"></div><div class="sub-card-copy"><span class="sub-card-number">03</span><h2>«Умный комфорт» StarLine</h2><p>Frame bureau</p><span class="watch">Смотреть</span></div></a>
+<a class="sub-card road" href="https://kinescope.io/vHtQAx8wRU3jbJXSw66r5n" data-video-id="vHtQAx8wRU3jbJXSw66r5n"><div class="project-sprite sprite-12 sub-picture" role="img" aria-label="Панорамная карта России из ролика выставки «Дорога 2025»"></div><div class="sub-card-copy"><span class="sub-card-number">04</span><h2>Международная выставка <span class="nowrap">«Дорога 2025»</span></h2><p>Центр актуальной документалистики</p><span class="watch">Смотреть</span></div></a>
 </section></main>
 <div class="video-modal" id="video-modal" role="dialog" aria-modal="true" aria-label="Просмотр проекта" aria-hidden="true" tabindex="-1">
   <div class="video-dialog">
