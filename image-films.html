@@ -67,6 +67,19 @@ body.video-open{overflow:hidden}
 @media(max-width:600px){.video-modal{padding:10px}.video-frame{border-radius:8px}.video-modal-close{top:-46px;width:36px;height:36px}}
 
 
+
+/* Kuindzhi gets the same subtle dark-green overlay on desktop and mobile */
+.sub-card:nth-child(2) .sub-picture{position:relative;isolation:isolate}
+.sub-card:nth-child(2) .sub-picture:after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(90deg,rgba(13,53,46,.62) 0%,rgba(13,53,46,.38) 43%,rgba(13,53,46,.05) 100%);
+  pointer-events:none;
+}
+/* Chistyakov stays with its original image treatment; no additional overlay */
+.sub-card:nth-child(3) .sub-picture:after{display:none!important;content:none!important}
+
 </style></head><body><main class="subpage"><nav class="subpage-head"><span class="identity-name">Мария Волкова · Портфолио</span><a class="back-link" href="index.html">← На главную</a></nav><header class="page-title"><h1>Имиджевые ролики</h1></header><section class="sub-grid">
 <a class="sub-card" href="https://kinescope.io/oCtieubbN6AmHytFLy9CKD" data-video-id="oCtieubbN6AmHytFLy9CKD"><div class="project-sprite sprite-06 sub-picture" role="img" aria-label="Портрет художника в музее-квартире И. И. Бродского"></div><div class="sub-card-copy"><span class="sub-card-number">01</span><h2><span class="project-title-line">Музей-квартира</span><span class="project-title-line">И.&nbsp;И.&nbsp;Бродского</span></h2><span class="watch">Смотреть ↗</span></div></a>
 <a class="sub-card" href="https://kinescope.io/0q32btNRyfhryGFLvM1BCM" data-video-id="0q32btNRyfhryGFLvM1BCM"><div class="project-sprite sprite-07 sub-picture" role="img" aria-label="Интерьер музея-квартиры А. И. Куинджи"></div><div class="sub-card-copy"><span class="sub-card-number">02</span><h2><span class="project-title-line">Музей-квартира</span><span class="project-title-line">А.&nbsp;И.&nbsp;Куинджи</span></h2><span class="watch">Смотреть ↗</span></div></a>
