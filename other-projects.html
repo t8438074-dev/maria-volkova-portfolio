@@ -97,6 +97,25 @@ body.video-open{overflow:hidden}
   .sub-card .watch{min-height:30px;margin-top:11px;padding-inline:12px;font-size:10px}
 }
 
+
+/* Very subtle desktop-only reduction of the secondary project cards */
+@media(min-width:761px){
+  .sub-grid{max-width:1660px;column-gap:17px;row-gap:17px}
+  .sub-card .sub-picture{aspect-ratio:1.84/1}
+  .sub-card-copy{padding:20px}
+  .sub-card h2{font-size:clamp(22px,2.2vw,32px)}
+  .sub-card .watch{min-height:34px;margin-top:15px}
+}
+/* Keep the established mobile card dimensions */
+@media(max-width:760px){
+  .sub-grid{width:100%;row-gap:12px}
+  .sub-card .sub-picture{aspect-ratio:16/9}
+  .sub-card-copy{padding:14px}
+  .sub-card h2{font-size:clamp(20px,5.6vw,25px);margin-top:9px}
+  .sub-card p{font-size:10px;margin-top:5px}
+  .sub-card .watch{min-height:32px;margin-top:14px;padding:0 13px;font-size:10px}
+}
+
 </style></head><body><main class="subpage"><nav class="subpage-head"><span class="identity-name">Мария Волкова · Портфолио</span><a class="back-link" href="index.html">← На главную</a></nav><header class="page-title"><h1>Другие проекты</h1></header><section class="sub-grid">
 <a class="sub-card" href="https://kinescope.io/5uPzRdGGHUby8i2DJUJHnu" data-video-id="5uPzRdGGHUby8i2DJUJHnu"><div class="project-sprite sprite-09 sub-picture" role="img" aria-label="Заставка фестиваля «Пенаты Jazz»"></div><div class="sub-card-copy"><span class="sub-card-number">01</span><h2>«Пенаты Jazz»</h2><p>Музей Академии художеств</p><span class="watch">Смотреть</span></div></a>
 <a class="sub-card" href="https://kinescope.io/nijGVNzp4HhbpZVCWGBpjB" data-video-id="nijGVNzp4HhbpZVCWGBpjB"><div class="project-sprite sprite-10 sub-picture" role="img" aria-label="Выставочные стенды с этикетками проекта «Охлаждённое до совершенства»"></div><div class="sub-card-copy"><span class="sub-card-number">02</span><h2>«Охлаждённое до совершенства»</h2><p>Frame Bureau</p><span class="watch">Смотреть</span></div></a>
