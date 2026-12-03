@@ -1,0 +1,266 @@
+[
+  {
+    "id": "01-most",
+    "title": "Мост с русским характером",
+    "group": "Главная страница",
+    "source": "vlcsnap-2026-12-02-21h46m20s061.webp",
+    "source_dimensions": [
+      1920,
+      1080
+    ],
+    "desktop_file": "desktop/01-most-desktop.webp",
+    "desktop_dimensions": [
+      1920,
+      1080
+    ],
+    "mobile_file": "mobile/01-most-mobile.webp",
+    "mobile_dimensions": [
+      900,
+      506
+    ],
+    "focal_point": "58% 50%",
+    "processing": "Сохранена мягкая рассветная дымка; немного усилены тональный диапазон и цвет."
+  },
+  {
+    "id": "02-academy",
+    "title": "Фильм о музее Академии художеств",
+    "group": "Главная страница",
+    "source": "академия художеств.webp",
+    "source_dimensions": [
+      1920,
+      1080
+    ],
+    "desktop_file": "desktop/02-academy-desktop.webp",
+    "desktop_dimensions": [
+      1920,
+      1080
+    ],
+    "mobile_file": "mobile/02-academy-mobile.webp",
+    "mobile_dimensions": [
+      900,
+      506
+    ],
+    "focal_point": "52% 52%",
+    "processing": "Сохранены историческая графика слева и фасад; аккуратно усилена читаемость."
+  },
+  {
+    "id": "03-lev-golitsyn",
+    "title": "Левъ Голицынъ",
+    "group": "Главная страница",
+    "source": "vlcsnap-2026-12-02-22h40m37s296.webp",
+    "source_dimensions": [
+      2048,
+      1152
+    ],
+    "desktop_file": "desktop/03-lev-golitsyn-desktop.webp",
+    "desktop_dimensions": [
+      1920,
+      1080
+    ],
+    "mobile_file": "mobile/03-lev-golitsyn-mobile.webp",
+    "mobile_dimensions": [
+      900,
+      506
+    ],
+    "focal_point": "43% 50%",
+    "processing": "Сохранена глубокая тёмно-синяя атмосфера и фирменные надписи; не высветлялись чёрные."
+  },
+  {
+    "id": "04-lavna",
+    "title": "Новый порт Лавна",
+    "group": "Главная страница",
+    "source": "lavna_portfolio_still.jpg",
+    "source_dimensions": [
+      1920,
+      1080
+    ],
+    "desktop_file": "desktop/04-lavna-desktop.webp",
+    "desktop_dimensions": [
+      1920,
+      1080
+    ],
+    "mobile_file": "mobile/04-lavna-mobile.webp",
+    "mobile_dimensions": [
+      900,
+      506
+    ],
+    "focal_point": "52% 54%",
+    "processing": "Использован ранее выбранный и обработанный кадр 00:11,4; выполнена только лёгкая финальная коррекция."
+  },
+  {
+    "id": "05-igora-vtb",
+    "title": "Игора Драйв / ВТБ",
+    "group": "Главная страница",
+    "source": "игора д.webp",
+    "source_dimensions": [
+      2048,
+      1152
+    ],
+    "desktop_file": "desktop/05-igora-vtb-desktop.webp",
+    "desktop_dimensions": [
+      1920,
+      1080
+    ],
+    "mobile_file": "mobile/05-igora-vtb-mobile.webp",
+    "mobile_dimensions": [
+      900,
+      506
+    ],
+    "focal_point": "52% 50%",
+    "processing": "Сохранены человек, VR-симулятор и бренд ВТБ; немного подчёркнут контраст."
+  },
+  {
+    "id": "06-brodsky",
+    "title": "Музей-квартира И. И. Бродского",
+    "group": "Имиджевые ролики",
+    "source": "бродский.webp",
+    "source_dimensions": [
+      1920,
+      1080
+    ],
+    "desktop_file": "desktop/06-brodsky-desktop.webp",
+    "desktop_dimensions": [
+      1920,
+      1080
+    ],
+    "mobile_file": "mobile/06-brodsky-mobile.webp",
+    "mobile_dimensions": [
+      900,
+      506
+    ],
+    "focal_point": "50% 50%",
+    "processing": "Слегка нейтрализован жёлтый оттенок, сохранён портрет как смысловой центр."
+  },
+  {
+    "id": "07-kuindzhi",
+    "title": "Музей-квартира А. И. Куинджи",
+    "group": "Имиджевые ролики",
+    "source": "куинджи.webp",
+    "source_dimensions": [
+      2048,
+      1152
+    ],
+    "desktop_file": "desktop/07-kuindzhi-desktop.webp",
+    "desktop_dimensions": [
+      1920,
+      1080
+    ],
+    "mobile_file": "mobile/07-kuindzhi-mobile.webp",
+    "mobile_dimensions": [
+      900,
+      506
+    ],
+    "focal_point": "52% 50%",
+    "processing": "Умерена избыточная желтизна интерьера, сохранена тёплая музейная атмосфера."
+  },
+  {
+    "id": "08-chistyakov",
+    "title": "Дом-музей П. П. Чистякова",
+    "group": "Имиджевые ролики",
+    "source": "чистяков.webp",
+    "source_dimensions": [
+      2048,
+      1152
+    ],
+    "desktop_file": "desktop/08-chistyakov-desktop.webp",
+    "desktop_dimensions": [
+      1920,
+      1080
+    ],
+    "mobile_file": "mobile/08-chistyakov-mobile.webp",
+    "mobile_dimensions": [
+      900,
+      506
+    ],
+    "focal_point": "52% 50%",
+    "processing": "Немного смягчён общий жёлтый оттенок; не применялось агрессивное высветление бликов."
+  },
+  {
+    "id": "09-penaty-jazz",
+    "title": "Пенаты Jazz",
+    "group": "Другие проекты",
+    "source": "vlcsnap-2026-12-02-22h50m59s967.webp",
+    "source_dimensions": [
+      2048,
+      1152
+    ],
+    "desktop_file": "desktop/09-penaty-jazz-desktop.webp",
+    "desktop_dimensions": [
+      1920,
+      1080
+    ],
+    "mobile_file": "mobile/09-penaty-jazz-mobile.webp",
+    "mobile_dimensions": [
+      900,
+      506
+    ],
+    "focal_point": "50% 50%",
+    "processing": "Сохранены авторская оранжевая графика и насыщенная зелень."
+  },
+  {
+    "id": "10-erarta",
+    "title": "Охлаждённый до совершенства",
+    "group": "Другие проекты",
+    "source": "vlcsnap-2026-12-02-23h04m55s578.webp",
+    "source_dimensions": [
+      2048,
+      1152
+    ],
+    "desktop_file": "desktop/10-erarta-desktop.webp",
+    "desktop_dimensions": [
+      1920,
+      1080
+    ],
+    "mobile_file": "mobile/10-erarta-mobile.webp",
+    "mobile_dimensions": [
+      900,
+      506
+    ],
+    "focal_point": "50% 50%",
+    "processing": "Немного подняты полутона и детали экспозиции; атмосфера затемнённого зала сохранена."
+  },
+  {
+    "id": "11-starline",
+    "title": "StarLine — Умный комфорт",
+    "group": "Другие проекты",
+    "source": "vlcsnap-2026-12-02-22h55m59s003.webp",
+    "source_dimensions": [
+      1920,
+      1080
+    ],
+    "desktop_file": "desktop/11-starline-desktop.webp",
+    "desktop_dimensions": [
+      1920,
+      1080
+    ],
+    "mobile_file": "mobile/11-starline-mobile.webp",
+    "mobile_dimensions": [
+      900,
+      506
+    ],
+    "focal_point": "50% 50%",
+    "processing": "Сохранены яркие голубые интерфейсные элементы и персонаж."
+  },
+  {
+    "id": "12-doroga-2025",
+    "title": "Международная специализированная выставка «Дорога 2025»",
+    "group": "Другие проекты",
+    "source": "doroga_2025_panorama.webp",
+    "source_dimensions": [
+      1920,
+      720
+    ],
+    "desktop_file": "desktop/12-doroga-2025-desktop.webp",
+    "desktop_dimensions": [
+      1920,
+      720
+    ],
+    "mobile_file": "mobile/12-doroga-2025-mobile.webp",
+    "mobile_dimensions": [
+      900,
+      338
+    ],
+    "focal_point": "50% 50%",
+    "processing": "Использована версия без чёрных полос; сохранено панорамное соотношение сторон, не обрезаны географические подписи."
+  }
+]
