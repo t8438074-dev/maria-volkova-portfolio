@@ -33,8 +33,64 @@
 .image-film-sprite{display:block;aspect-ratio:2.05/1;overflow:hidden;border-radius:6px}
 .image-film-teaser>.teaser-sprite{display:block;width:118px;height:70px;border-radius:6px}
 .sub-card .sub-picture{display:block;aspect-ratio:16/9;overflow:hidden;background-color:#0f2730}
-</style></head><body><main class="subpage"><nav class="subpage-head"><span class="identity-name">Мария Волкова · Портфолио</span><a class="back-link" href="index.html">← На главную</a></nav><header class="page-title"><small>Три музейных проекта</small><h1>Имиджевые ролики</h1></header><section class="sub-grid">
-<a class="sub-card" href="https://disk.yandex.ru/d/xrVBf1Rbx0K39w/AH%20Brodsky%20v01.mp4" target="_blank" rel="noopener noreferrer"><div class="project-sprite sprite-06 sub-picture" role="img" aria-label="Портрет художника в музее-квартире И. И. Бродского"></div><div class="sub-card-copy"><span class="sub-card-number">01</span><h2>Музей-квартира И. И. Бродского</h2><p>Имиджевый ролик</p><span class="watch">Смотреть ↗</span></div></a>
-<a class="sub-card" href="https://disk.yandex.ru/d/xrVBf1Rbx0K39w/AH%20Kuingi%20v01%20cc.mp4" target="_blank" rel="noopener noreferrer"><div class="project-sprite sprite-07 sub-picture" role="img" aria-label="Интерьер музея-квартиры А. И. Куинджи"></div><div class="sub-card-copy"><span class="sub-card-number">02</span><h2>Музей-квартира А. И. Куинджи</h2><p>Имиджевый ролик</p><span class="watch">Смотреть ↗</span></div></a>
-<a class="sub-card" href="https://disk.yandex.ru/d/xrVBf1Rbx0K39w/MAX%20Chistyakov%20Mussorgsky.mov" target="_blank" rel="noopener noreferrer"><div class="project-sprite sprite-08 sub-picture" role="img" aria-label="Картина на мольберте в доме-музее П. П. Чистякова"></div><div class="sub-card-copy"><span class="sub-card-number">03</span><h2>Дом-музей П. П. Чистякова</h2><p>Имиджевый ролик</p><span class="watch">Смотреть ↗</span></div></a>
-</section></main></body></html>
+
+/* Kinescope modal player */
+.video-modal{position:fixed;inset:0;z-index:1000;display:none;align-items:center;justify-content:center;padding:clamp(12px,3vw,40px);background:rgba(5,18,16,.88);backdrop-filter:blur(7px)}
+.video-modal.is-open{display:flex}
+.video-dialog{position:relative;width:min(100%,1120px);margin:auto}
+.video-frame{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:12px;background:#000;box-shadow:0 24px 80px rgba(0,0,0,.35)}
+.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video-modal-close{position:absolute;right:0;top:-48px;width:38px;height:38px;display:grid;place-items:center;border:1px solid rgba(246,241,232,.55);border-radius:50%;background:rgba(13,53,46,.7);color:#f6f1e8;font-size:25px;line-height:1;cursor:pointer}
+.video-modal-close:hover{background:#f6f1e8;color:#0d352e}
+body.video-open{overflow:hidden}
+.sub-card .watch{text-transform:none!important;letter-spacing:.02em}
+@media(max-width:600px){.video-modal{padding:10px}.video-frame{border-radius:8px}.video-modal-close{top:-46px;width:36px;height:36px}}
+
+</style></head><body><main class="subpage"><nav class="subpage-head"><span class="identity-name">Мария Волкова · Портфолио</span><a class="back-link" href="index.html">← На главную</a></nav><header class="page-title"><h1>Имиджевые ролики</h1></header><section class="sub-grid">
+<a class="sub-card" href="https://kinescope.io/oCtieubbN6AmHytFLy9CKD" data-video-id="oCtieubbN6AmHytFLy9CKD"><div class="project-sprite sprite-06 sub-picture" role="img" aria-label="Портрет художника в музее-квартире И. И. Бродского"></div><div class="sub-card-copy"><span class="sub-card-number">01</span><h2>Музей-квартира И.&nbsp;И.&nbsp;Бродского</h2><span class="watch">Смотреть ↗</span></div></a>
+<a class="sub-card" href="https://kinescope.io/0q32btNRyfhryGFLvM1BCM" data-video-id="0q32btNRyfhryGFLvM1BCM"><div class="project-sprite sprite-07 sub-picture" role="img" aria-label="Интерьер музея-квартиры А. И. Куинджи"></div><div class="sub-card-copy"><span class="sub-card-number">02</span><h2>Музей-квартира А.&nbsp;И.&nbsp;Куинджи</h2><span class="watch">Смотреть ↗</span></div></a>
+<a class="sub-card" href="https://kinescope.io/jSLosvV3WrDQZmgB4eUJD1" data-video-id="jSLosvV3WrDQZmgB4eUJD1"><div class="project-sprite sprite-08 sub-picture" role="img" aria-label="Картина на мольберте в доме-музее П. П. Чистякова"></div><div class="sub-card-copy"><span class="sub-card-number">03</span><h2>Дом-музей П.&nbsp;П.&nbsp;Чистякова</h2><span class="watch">Смотреть ↗</span></div></a>
+</section></main>
+<div class="video-modal" id="video-modal" role="dialog" aria-modal="true" aria-label="Просмотр проекта" aria-hidden="true" tabindex="-1">
+  <div class="video-dialog">
+    <button class="video-modal-close" id="video-modal-close" type="button" aria-label="Закрыть видео">×</button>
+    <div class="video-frame"><iframe id="video-frame" title="Видео проекта" loading="lazy" allow="autoplay; fullscreen; picture-in-picture; encrypted-media; gyroscope; accelerometer; clipboard-write; screen-wake-lock;" allowfullscreen></iframe></div>
+  </div>
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const modal = document.getElementById("video-modal");
+  const frame = document.getElementById("video-frame");
+  const closeButton = document.getElementById("video-modal-close");
+  if (!modal || !frame || !closeButton) return;
+  let lastTrigger = null;
+  function closeVideo() {
+    modal.classList.remove("is-open");
+    modal.setAttribute("aria-hidden", "true");
+    document.body.classList.remove("video-open");
+    frame.removeAttribute("src");
+    if (lastTrigger) lastTrigger.focus();
+  }
+  document.querySelectorAll("[data-video-id]").forEach(function (trigger) {
+    trigger.addEventListener("click", function (event) {
+      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      lastTrigger = trigger;
+      frame.src = "https://kinescope.io/embed/" + encodeURIComponent(trigger.dataset.videoId) + "?preload=0&autoplay=1";
+      modal.classList.add("is-open");
+      modal.setAttribute("aria-hidden", "false");
+      document.body.classList.add("video-open");
+      closeButton.focus();
+    });
+  });
+  closeButton.addEventListener("click", closeVideo);
+  modal.addEventListener("click", function (event) {
+    if (event.target === modal) closeVideo();
+  });
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape" && modal.classList.contains("is-open")) closeVideo();
+  });
+});
+</script>
+
+</body></html>
