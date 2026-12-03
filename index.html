@@ -148,39 +148,6 @@ body.video-open{overflow:hidden}
   .film-grid .film-card:nth-child(2) .film-copy .index{margin:0 0 7px!important}
   .film-grid .film-card:nth-child(2) .film-copy h2{margin:0!important}
 }
-
-/* Cross-browser first-screen spacing and Chistyakov image treatment */
-@media(min-width:761px){
-  .film-grid{row-gap:clamp(40px,5vh,52px)}
-  .image-film-card:nth-child(3) .image-film-sprite{position:relative;isolation:isolate}
-  .image-film-card:nth-child(3) .image-film-sprite:after{
-    content:"";
-    position:absolute;
-    inset:0;
-    background:linear-gradient(90deg,rgba(13,53,46,.62) 0%,rgba(13,53,46,.38) 43%,rgba(13,53,46,.05) 100%);
-    pointer-events:none;
-  }
-}
-@media(max-width:760px){.film-grid{row-gap:9px}}
-
-
-/* Final correction: equal project spacing, slightly larger hero, Kuindzhi treatment only */
-@media(min-width:761px){
-  .film-grid{row-gap:12px}
-  .hero{min-height:clamp(404px,28vw,434px)}
-}
-@media(min-width:1500px){.hero{min-height:434px}}
-@media(max-width:760px){.film-grid{row-gap:9px}}
-.image-film-card:nth-child(3) .image-film-sprite:after{display:none!important;content:none!important}
-.image-film-card:nth-child(2) .image-film-sprite{position:relative;isolation:isolate}
-.image-film-card:nth-child(2) .image-film-sprite:after{
-  content:"";
-  position:absolute;
-  inset:0;
-  background:linear-gradient(90deg,rgba(13,53,46,.62) 0%,rgba(13,53,46,.38) 43%,rgba(13,53,46,.05) 100%);
-  pointer-events:none;
-}
-
 </style></head>
 <body><div class="site">
 <header class="topbar"><div class="identity" aria-label="Мария Волкова — Портфолио"><span class="identity-name">Мария Волкова</span><span class="identity-rule" aria-hidden="true"></span><span class="identity-title">Портфолио</span></div><a class="other-link" href="other-projects.html">Другие проекты <svg viewBox="0 0 26 15" aria-hidden="true"><path d="M1 7.5h23M17 1l7 6.5-7 6.5"/></svg></a></header>
