@@ -16,24 +16,45 @@
 @media (min-width:1500px){.hero{min-height:600px}.film-card{height:285px}.image-films{margin-top:20px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
 
-/* Responsive project thumbnails: one optimized sprite sheet */
-.project-sprite{background-image:url('assets/project-sprite.webp');background-repeat:no-repeat;background-size:300% 400%;}
-.sprite-01{background-position:0 0}
-.sprite-02{background-position:50% 0}
-.sprite-03{background-position:100% 0}
-.sprite-04{background-position:0 33.3333%}
-.sprite-05{background-position:50% 33.3333%}
-.sprite-06{background-position:100% 33.3333%}
-.sprite-07{background-position:0 66.6667%}
-.sprite-08{background-position:50% 66.6667%}
-.sprite-09{background-position:100% 66.6667%}
-.sprite-10{background-position:0 100%}
-.sprite-11{background-position:50% 100%}
-.sprite-12{background-position:100% 100%}
-.film-card>.film-card-sprite{position:absolute;z-index:-2;inset:0}
+
+/* Project stills use individual optimized files: no missing sprite sheet, no image filters */
+.project-sprite{display:block;background-repeat:no-repeat!important;background-position:center!important;background-size:cover!important;filter:none!important;opacity:1!important}
+.sprite-01{background-image:url('assets/desktop/01-most-desktop.webp')!important}
+.sprite-02{background-image:url('assets/desktop/02-academy-desktop.webp')!important}
+.sprite-03{background-image:url('assets/desktop/03-lev-golitsyn-desktop.webp')!important}
+.sprite-04{background-image:url('assets/desktop/04-lavna-desktop.webp')!important}
+.sprite-05{background-image:url('assets/desktop/05-igora-vtb-desktop.webp')!important}
+.sprite-06{background-image:url('assets/desktop/06-brodsky-desktop.webp')!important}
+.sprite-07{background-image:url('assets/desktop/07-kuindzhi-desktop.webp')!important}
+.sprite-08{background-image:url('assets/desktop/08-chistyakov-desktop.webp')!important}
+.sprite-09{background-image:url('assets/desktop/09-penaty-jazz-desktop.webp')!important}
+.sprite-10{background-image:url('assets/desktop/10-erarta-desktop.webp')!important}
+.sprite-11{background-image:url('assets/desktop/11-starline-desktop.webp')!important}
+.sprite-12{background-image:url('assets/desktop/12-doroga-2025-desktop.webp')!important}
+.project-sprite.sprite-07{background-image:url('assets/kuindzhi-room.webp')!important}
+.project-sprite.sprite-10{background-image:url('assets/erarta-labels.webp')!important}
 .image-film-sprite{display:block;aspect-ratio:2.05/1;overflow:hidden;border-radius:6px}
 .image-film-teaser>.teaser-sprite{display:block;width:118px;height:70px;border-radius:6px}
-.sub-card .sub-picture{display:block;aspect-ratio:16/9;overflow:hidden;background-color:#0f2730}
+.sub-card .sub-picture{display:block;width:100%;aspect-ratio:16/9;overflow:hidden;background-color:#0f2730;filter:none!important}
+.project-title-line{display:block;white-space:nowrap}
+.nowrap{white-space:nowrap}
+@media(max-width:760px){
+.project-sprite.sprite-01{background-image:url('assets/mobile/01-most-mobile.webp')!important}
+.project-sprite.sprite-02{background-image:url('assets/mobile/02-academy-mobile.webp')!important}
+.project-sprite.sprite-03{background-image:url('assets/mobile/03-lev-golitsyn-mobile.webp')!important}
+.project-sprite.sprite-04{background-image:url('assets/mobile/04-lavna-mobile.webp')!important}
+.project-sprite.sprite-05{background-image:url('assets/mobile/05-igora-vtb-mobile.webp')!important}
+.project-sprite.sprite-06{background-image:url('assets/mobile/06-brodsky-mobile.webp')!important}
+.project-sprite.sprite-07{background-image:url('assets/mobile/07-kuindzhi-mobile.webp')!important}
+.project-sprite.sprite-08{background-image:url('assets/mobile/08-chistyakov-mobile.webp')!important}
+.project-sprite.sprite-09{background-image:url('assets/mobile/09-penaty-jazz-mobile.webp')!important}
+.project-sprite.sprite-10{background-image:url('assets/mobile/10-erarta-mobile.webp')!important}
+.project-sprite.sprite-11{background-image:url('assets/mobile/11-starline-mobile.webp')!important}
+.project-sprite.sprite-12{background-image:url('assets/mobile/12-doroga-2025-mobile.webp')!important}
+.project-sprite.sprite-07{background-image:url('assets/kuindzhi-room.webp')!important}
+.project-sprite.sprite-10{background-image:url('assets/erarta-labels.webp')!important}
+}
+
 
 /* Kinescope modal player */
 .video-modal{position:fixed;inset:0;z-index:1000;display:none;align-items:center;justify-content:center;padding:clamp(12px,3vw,40px);background:rgba(5,18,16,.88);backdrop-filter:blur(7px)}
@@ -44,27 +65,46 @@
 .video-modal-close{position:absolute;right:0;top:-48px;width:38px;height:38px;display:grid;place-items:center;border:1px solid rgba(246,241,232,.55);border-radius:50%;background:rgba(13,53,46,.7);color:#f6f1e8;font-size:25px;line-height:1;cursor:pointer}
 .video-modal-close:hover{background:#f6f1e8;color:#0d352e}
 body.video-open{overflow:hidden}
-.sub-card .watch{text-transform:none!important;letter-spacing:.02em}
 @media(max-width:600px){.video-modal{padding:10px}.video-frame{border-radius:8px}.video-modal-close{top:-46px;width:36px;height:36px}}
 
 
-.project-sprite.sprite-07{background-image:url('assets/kuindzhi-room.webp');background-size:cover;background-position:center}
-.project-sprite.sprite-10{background-image:url('assets/erarta-labels.webp');background-size:cover;background-position:center}
+
+/* Clear project cards: original stills without an overlay; captions sit below */
+.film-card{display:grid!important;grid-template-columns:minmax(0,1fr) 58px;grid-template-rows:auto auto;grid-template-areas:"poster poster" "copy action";height:auto!important;min-height:0;overflow:hidden;border-radius:11px;background:var(--forest);color:var(--cream)}
+.film-card:before{display:none!important;content:none!important}
+.film-card>.film-card-sprite{grid-area:poster;position:relative!important;inset:auto!important;z-index:0!important;width:100%;height:auto;aspect-ratio:16/9;background-color:#e8e0d6;filter:none!important}
+.film-copy{grid-area:copy;width:100%!important;height:auto!important;min-height:144px;padding:16px 18px 18px!important;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;background:var(--forest)}
+.film-copy .index{font-size:12px;line-height:1;margin:0 0 11px!important;gap:8px}
+.film-copy .index:after{width:27px}
+.film-copy h2{max-width:34ch;margin:0!important;font-size:clamp(21px,1.95vw,31px);line-height:1.07;font-weight:740;letter-spacing:-.04em;text-wrap:pretty}
+.film-copy p{margin:8px 0 0!important;font-size:clamp(11px,.82vw,13px);line-height:1.32;letter-spacing:.02em;text-transform:none;color:rgba(246,241,232,.88)}
+.card-play{grid-area:action;position:static!important;align-self:center;justify-self:center;margin:0 13px 0 0!important;width:38px;height:38px}
+.film-card:hover .card-play{background:var(--cream);color:var(--forest)}
+.image-film-name{display:flex;flex-direction:column;gap:2px;overflow-wrap:normal}
+.image-film-name>span{display:block;white-space:nowrap}
+@media(max-width:760px){
+.film-card{grid-template-columns:minmax(0,1fr) 50px;grid-template-rows:auto auto}
+.film-copy{min-height:128px;padding:13px 15px 15px!important}
+.film-copy .index{font-size:10px;margin-bottom:9px!important}
+.film-copy h2{font-size:clamp(19px,5.5vw,25px);line-height:1.06}
+.film-copy p{font-size:10px;margin-top:7px!important}
+.card-play{width:33px;height:33px;margin-right:10px!important}
+}
 </style></head>
 <body><div class="site">
 <header class="topbar"><div class="identity" aria-label="Мария Волкова — Портфолио"><span class="identity-name">Мария Волкова</span><span class="identity-rule" aria-hidden="true"></span><span class="identity-title">Портфолио</span></div><a class="other-link" href="other-projects.html">Другие проекты <svg viewBox="0 0 26 15" aria-hidden="true"><path d="M1 7.5h23M17 1l7 6.5-7 6.5"/></svg></a></header>
 <main>
-<section class="hero" aria-labelledby="hero-title"><picture class="hero-picture"><img src="assets/hero.webp" alt="Мост над водой в мягком рассветном тумане" fetchpriority="high"></picture><div class="hero-copy"><div class="index">01</div><h1 id="hero-title">«Мост<br>с русским<br>характером»</h1><p class="hero-type">«Центр актуальной документалистики»</p><a class="play-link" href="https://kinescope.io/eaWybRvNLh3x1hG9TLTdeh" data-video-id="eaWybRvNLh3x1hG9TLTdeh" aria-label="Смотреть «Мост с русским характером»"><svg viewBox="0 0 14 16" aria-hidden="true"><path d="M1 1 13 8 1 15z" fill="currentColor"/></svg></a></div></section>
+<section class="hero" aria-labelledby="hero-title"><picture class="hero-picture"><img src="assets/hero.webp" alt="Мост над водой в мягком рассветном тумане" fetchpriority="high"></picture><div class="hero-copy"><div class="index">01</div><h1 id="hero-title">«Мост<br>с русским<br>характером»</h1><p class="hero-type">Центр актуальной документалистики</p><a class="play-link" href="https://kinescope.io/eaWybRvNLh3x1hG9TLTdeh" data-video-id="eaWybRvNLh3x1hG9TLTdeh" aria-label="Смотреть «Мост с русским характером»"><svg viewBox="0 0 14 16" aria-hidden="true"><path d="M1 1 13 8 1 15z" fill="currentColor"/></svg></a></div></section>
 <section class="film-grid" aria-label="Основные проекты">
-<a class="film-card" href="https://kinescope.io/8HGbhmPJAGj9a6FKbXKz8q" data-video-id="8HGbhmPJAGj9a6FKbXKz8q" aria-label="Смотреть «Музей Академии художеств»"><div class="project-sprite sprite-02 film-card-sprite" role="img" aria-label="Фасад музея Академии художеств, совмещённый с исторической гравюрой"></div><div class="film-copy"><span class="index">02</span><h2>Музей Академии художеств</h2><p>«Центр актуальной документалистики»</p></div><span class="card-play"><svg viewBox="0 0 14 16" aria-hidden="true"><path d="M1 1 13 8 1 15z" fill="currentColor"/></svg></span></a>
-<a class="film-card" href="https://kinescope.io/2jGAGRrdzgDA7ca56FjdpL" data-video-id="2jGAGRrdzgDA7ca56FjdpL" aria-label="Смотреть «Лев Голицынъ»"><div class="project-sprite sprite-03 film-card-sprite" role="img" aria-label="Бутылка игристого вина Левъ Голицынъ во льду на тёмно-синем фоне"></div><div class="film-copy"><span class="index">03</span><h2>«Лев Голицынъ»</h2><p>«Frame bureau»</p></div><span class="card-play"><svg viewBox="0 0 14 16" aria-hidden="true"><path d="M1 1 13 8 1 15z" fill="currentColor"/></svg></span></a>
-<a class="film-card" href="https://kinescope.io/aDmkWMLsT7p6LMq8LTTcMa" data-video-id="aDmkWMLsT7p6LMq8LTTcMa" aria-label="Смотреть «Морской торговый порт Лавна»"><div class="project-sprite sprite-04 film-card-sprite" role="img" aria-label="Грузовое судно и буксиры в порту Лавна"></div><div class="film-copy"><span class="index">04</span><h2>Морской торговый порт «Лавна»</h2><p>«Центр актуальной документалистики»</p></div><span class="card-play"><svg viewBox="0 0 14 16" aria-hidden="true"><path d="M1 1 13 8 1 15z" fill="currentColor"/></svg></span></a>
-<a class="film-card" href="https://kinescope.io/48qYQTBegK42gia42m4dJe" data-video-id="48qYQTBegK42gia42m4dJe" aria-label="Смотреть GARAGE FEST «Игора Драйв»"><div class="project-sprite sprite-05 film-card-sprite" role="img" aria-label="Посетитель у гоночного VR-симулятора с логотипом ВТБ"></div><div class="film-copy"><span class="index">05</span><h2>GARAGE FEST «Игора Драйв»</h2><p>«Frame bureau»</p></div><span class="card-play"><svg viewBox="0 0 14 16" aria-hidden="true"><path d="M1 1 13 8 1 15z" fill="currentColor"/></svg></span></a>
+<a class="film-card" href="https://kinescope.io/8HGbhmPJAGj9a6FKbXKz8q" data-video-id="8HGbhmPJAGj9a6FKbXKz8q" aria-label="Смотреть «Музей Академии художеств»"><div class="project-sprite sprite-02 film-card-sprite" role="img" aria-label="Фасад музея Академии художеств, совмещённый с исторической гравюрой"></div><div class="film-copy"><span class="index">02</span><h2>Музей Академии художеств</h2><p>Центр актуальной документалистики</p></div><span class="card-play"><svg viewBox="0 0 14 16" aria-hidden="true"><path d="M1 1 13 8 1 15z" fill="currentColor"/></svg></span></a>
+<a class="film-card" href="https://kinescope.io/2jGAGRrdzgDA7ca56FjdpL" data-video-id="2jGAGRrdzgDA7ca56FjdpL" aria-label="Смотреть «Лев Голицынъ»"><div class="project-sprite sprite-03 film-card-sprite" role="img" aria-label="Бутылка игристого вина Левъ Голицынъ во льду на тёмно-синем фоне"></div><div class="film-copy"><span class="index">03</span><h2>«Лев Голицынъ»</h2><p>Frame bureau</p></div><span class="card-play"><svg viewBox="0 0 14 16" aria-hidden="true"><path d="M1 1 13 8 1 15z" fill="currentColor"/></svg></span></a>
+<a class="film-card" href="https://kinescope.io/aDmkWMLsT7p6LMq8LTTcMa" data-video-id="aDmkWMLsT7p6LMq8LTTcMa" aria-label="Смотреть «Морской торговый порт Лавна»"><div class="project-sprite sprite-04 film-card-sprite" role="img" aria-label="Грузовое судно и буксиры в порту Лавна"></div><div class="film-copy"><span class="index">04</span><h2>Морской торговый порт «Лавна»</h2><p>Центр актуальной документалистики</p></div><span class="card-play"><svg viewBox="0 0 14 16" aria-hidden="true"><path d="M1 1 13 8 1 15z" fill="currentColor"/></svg></span></a>
+<a class="film-card" href="https://kinescope.io/48qYQTBegK42gia42m4dJe" data-video-id="48qYQTBegK42gia42m4dJe" aria-label="Смотреть GARAGE FEST «Игора Драйв»"><div class="project-sprite sprite-05 film-card-sprite" role="img" aria-label="Посетитель у гоночного VR-симулятора с логотипом ВТБ"></div><div class="film-copy"><span class="index">05</span><h2>GARAGE FEST «Игора Драйв»</h2><p>Frame bureau</p></div><span class="card-play"><svg viewBox="0 0 14 16" aria-hidden="true"><path d="M1 1 13 8 1 15z" fill="currentColor"/></svg></span></a>
 </section>
 <section class="image-films" aria-labelledby="image-films-title"><div class="section-heading"><h2 id="image-films-title">Имиджевые<br>ролики</h2></div><a class="image-film-teaser" href="image-films.html" aria-label="Открыть раздел Имиджевые ролики"><span class="image-film-teaser-copy">Имиджевые ролики →</span><div class="project-sprite sprite-06 teaser-sprite" role="img" aria-label="Портрет художника в музейной экспозиции"></div></a><div class="image-film-grid">
-<a class="image-film-card" href="https://kinescope.io/oCtieubbN6AmHytFLy9CKD" data-video-id="oCtieubbN6AmHytFLy9CKD"><div class="project-sprite sprite-06 image-film-sprite" role="img" aria-label="Портрет художника в музее-квартире И. И. Бродского"></div><span class="image-film-meta"><span class="image-film-num">01</span><span><span class="image-film-name">Музей-квартира И.&nbsp;И.&nbsp;Бродского</span></span><span class="image-film-arrow">↗</span></span></a>
-<a class="image-film-card" href="https://kinescope.io/0q32btNRyfhryGFLvM1BCM" data-video-id="0q32btNRyfhryGFLvM1BCM"><div class="project-sprite sprite-07 image-film-sprite" role="img" aria-label="Интерьер музея-квартиры А. И. Куинджи"></div><span class="image-film-meta"><span class="image-film-num">02</span><span><span class="image-film-name">Музей-квартира А.&nbsp;И.&nbsp;Куинджи</span></span><span class="image-film-arrow">↗</span></span></a>
-<a class="image-film-card" href="https://kinescope.io/jSLosvV3WrDQZmgB4eUJD1" data-video-id="jSLosvV3WrDQZmgB4eUJD1"><div class="project-sprite sprite-08 image-film-sprite" role="img" aria-label="Картина на мольберте в доме-музее П. П. Чистякова"></div><span class="image-film-meta"><span class="image-film-num">03</span><span><span class="image-film-name">Дом-музей П.&nbsp;П.&nbsp;Чистякова</span></span><span class="image-film-arrow">↗</span></span></a>
+<a class="image-film-card" href="https://kinescope.io/oCtieubbN6AmHytFLy9CKD" data-video-id="oCtieubbN6AmHytFLy9CKD"><div class="project-sprite sprite-06 image-film-sprite" role="img" aria-label="Портрет художника в музее-квартире И. И. Бродского"></div><span class="image-film-meta"><span class="image-film-num">01</span><span><span class="image-film-name"><span>Музей-квартира</span><span>И.&nbsp;И.&nbsp;Бродского</span></span></span><span class="image-film-arrow">↗</span></span></a>
+<a class="image-film-card" href="https://kinescope.io/0q32btNRyfhryGFLvM1BCM" data-video-id="0q32btNRyfhryGFLvM1BCM"><div class="project-sprite sprite-07 image-film-sprite" role="img" aria-label="Интерьер музея-квартиры А. И. Куинджи"></div><span class="image-film-meta"><span class="image-film-num">02</span><span><span class="image-film-name"><span>Музей-квартира</span><span>А.&nbsp;И.&nbsp;Куинджи</span></span></span><span class="image-film-arrow">↗</span></span></a>
+<a class="image-film-card" href="https://kinescope.io/jSLosvV3WrDQZmgB4eUJD1" data-video-id="jSLosvV3WrDQZmgB4eUJD1"><div class="project-sprite sprite-08 image-film-sprite" role="img" aria-label="Картина на мольберте в доме-музее П. П. Чистякова"></div><span class="image-film-meta"><span class="image-film-num">03</span><span><span class="image-film-name"><span>Дом-музей</span><span>П.&nbsp;П.&nbsp;Чистякова</span></span></span><span class="image-film-arrow">↗</span></span></a>
 </div></section>
 </main><footer class="footer"><span>Мария Волкова · Портфолио</span><a href="other-projects.html">Другие проекты ↗</a></footer></div>
 <div class="video-modal" id="video-modal" role="dialog" aria-modal="true" aria-label="Просмотр проекта" aria-hidden="true" tabindex="-1">
