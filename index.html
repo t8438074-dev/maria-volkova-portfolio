@@ -34,20 +34,76 @@
 .image-film-sprite{display:block;aspect-ratio:2.05/1;overflow:hidden;border-radius:6px}
 .image-film-teaser>.teaser-sprite{display:block;width:118px;height:70px;border-radius:6px}
 .sub-card .sub-picture{display:block;aspect-ratio:16/9;overflow:hidden;background-color:#0f2730}
+
+/* Kinescope modal player */
+.video-modal{position:fixed;inset:0;z-index:1000;display:none;align-items:center;justify-content:center;padding:clamp(12px,3vw,40px);background:rgba(5,18,16,.88);backdrop-filter:blur(7px)}
+.video-modal.is-open{display:flex}
+.video-dialog{position:relative;width:min(100%,1120px);margin:auto}
+.video-frame{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:12px;background:#000;box-shadow:0 24px 80px rgba(0,0,0,.35)}
+.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video-modal-close{position:absolute;right:0;top:-48px;width:38px;height:38px;display:grid;place-items:center;border:1px solid rgba(246,241,232,.55);border-radius:50%;background:rgba(13,53,46,.7);color:#f6f1e8;font-size:25px;line-height:1;cursor:pointer}
+.video-modal-close:hover{background:#f6f1e8;color:#0d352e}
+body.video-open{overflow:hidden}
+.sub-card .watch{text-transform:none!important;letter-spacing:.02em}
+@media(max-width:600px){.video-modal{padding:10px}.video-frame{border-radius:8px}.video-modal-close{top:-46px;width:36px;height:36px}}
+
 </style></head>
 <body><div class="site">
 <header class="topbar"><div class="identity" aria-label="Мария Волкова — Портфолио"><span class="identity-name">Мария Волкова</span><span class="identity-rule" aria-hidden="true"></span><span class="identity-title">Портфолио</span></div><a class="other-link" href="other-projects.html">Другие проекты <svg viewBox="0 0 26 15" aria-hidden="true"><path d="M1 7.5h23M17 1l7 6.5-7 6.5"/></svg></a></header>
 <main>
-<section class="hero" aria-labelledby="hero-title"><picture class="hero-picture"><img src="assets/hero.webp" alt="Мост над водой в мягком рассветном тумане" fetchpriority="high"></picture><div class="hero-copy"><div class="index">01</div><h1 id="hero-title">Мост<br>с русским<br>характером</h1><p class="hero-type">Документальный фильм<br>Центр актуальной документалистики</p><a class="play-link" href="https://disk.yandex.ru/i/g2qfH55YLphZeQ" target="_blank" rel="noopener noreferrer" aria-label="Смотреть фильм Мост с русским характером"><svg viewBox="0 0 14 16" aria-hidden="true"><path d="M1 1 13 8 1 15z" fill="currentColor"/></svg></a></div></section>
+<section class="hero" aria-labelledby="hero-title"><picture class="hero-picture"><img src="assets/hero.webp" alt="Мост над водой в мягком рассветном тумане" fetchpriority="high"></picture><div class="hero-copy"><div class="index">01</div><h1 id="hero-title">«Мост<br>с русским<br>характером»</h1><p class="hero-type">«Центр актуальной документалистики»</p><a class="play-link" href="https://kinescope.io/eaWybRvNLh3x1hG9TLTdeh" data-video-id="eaWybRvNLh3x1hG9TLTdeh" aria-label="Смотреть «Мост с русским характером»"><svg viewBox="0 0 14 16" aria-hidden="true"><path d="M1 1 13 8 1 15z" fill="currentColor"/></svg></a></div></section>
 <section class="film-grid" aria-label="Основные проекты">
-<a class="film-card" href="https://disk.yandex.ru/i/bdn6c_pXOFR49Q" target="_blank" rel="noopener noreferrer" aria-label="Смотреть фильм о музее Академии художеств"><div class="project-sprite sprite-02 film-card-sprite" role="img" aria-label="Фасад музея Академии художеств, совмещённый с исторической гравюрой"></div><div class="film-copy"><span class="index">02</span><h2>Фильм о музее Академии художеств</h2><p>Центр актуальной документалистики</p></div><span class="card-play"><svg viewBox="0 0 14 16" aria-hidden="true"><path d="M1 1 13 8 1 15z" fill="currentColor"/></svg></span></a>
-<a class="film-card" href="https://disk.yandex.ru/i/26gbpvRpUcEJrg" target="_blank" rel="noopener noreferrer" aria-label="Смотреть имиджевый ролик Левъ Голицынъ"><div class="project-sprite sprite-03 film-card-sprite" role="img" aria-label="Бутылка игристого вина Левъ Голицынъ во льду на тёмно-синем фоне"></div><div class="film-copy"><span class="index">03</span><h2>Левъ Голицынъ</h2><p>Имиджевый ролик · Студия Frame Bureau</p></div><span class="card-play"><svg viewBox="0 0 14 16" aria-hidden="true"><path d="M1 1 13 8 1 15z" fill="currentColor"/></svg></span></a>
-<a class="film-card" href="https://disk.yandex.ru/d/okt9P2h_5FOoBA/Lavna%20v7.2.mov" target="_blank" rel="noopener noreferrer" aria-label="Смотреть имиджевый ролик о порте Лавна"><div class="project-sprite sprite-04 film-card-sprite" role="img" aria-label="Грузовое судно и буксиры в порту Лавна"></div><div class="film-copy"><span class="index">04</span><h2>Новый порт Лавна</h2><p>Имиджевый ролик · Центр актуальной документалистики</p></div><span class="card-play"><svg viewBox="0 0 14 16" aria-hidden="true"><path d="M1 1 13 8 1 15z" fill="currentColor"/></svg></span></a>
-<a class="film-card" href="https://disk.yandex.ru/d/5nzpUNa9AqjrSA/VTB_Short.mp4" target="_blank" rel="noopener noreferrer" aria-label="Смотреть репортажный ролик Игора Драйв для ВТБ"><div class="project-sprite sprite-05 film-card-sprite" role="img" aria-label="Посетитель у гоночного VR-симулятора с логотипом ВТБ"></div><div class="film-copy"><span class="index">05</span><h2>Игора Драйв / ВТБ</h2><p>Репортажный ролик · Студия Frame Bureau</p></div><span class="card-play"><svg viewBox="0 0 14 16" aria-hidden="true"><path d="M1 1 13 8 1 15z" fill="currentColor"/></svg></span></a>
+<a class="film-card" href="https://kinescope.io/8HGbhmPJAGj9a6FKbXKz8q" data-video-id="8HGbhmPJAGj9a6FKbXKz8q" aria-label="Смотреть «Музей Академии художеств»"><div class="project-sprite sprite-02 film-card-sprite" role="img" aria-label="Фасад музея Академии художеств, совмещённый с исторической гравюрой"></div><div class="film-copy"><span class="index">02</span><h2>Музей Академии художеств</h2><p>«Центр актуальной документалистики»</p></div><span class="card-play"><svg viewBox="0 0 14 16" aria-hidden="true"><path d="M1 1 13 8 1 15z" fill="currentColor"/></svg></span></a>
+<a class="film-card" href="https://kinescope.io/2jGAGRrdzgDA7ca56FjdpL" data-video-id="2jGAGRrdzgDA7ca56FjdpL" aria-label="Смотреть «Лев Голицынъ»"><div class="project-sprite sprite-03 film-card-sprite" role="img" aria-label="Бутылка игристого вина Левъ Голицынъ во льду на тёмно-синем фоне"></div><div class="film-copy"><span class="index">03</span><h2>«Лев Голицынъ»</h2><p>«Frame bureau»</p></div><span class="card-play"><svg viewBox="0 0 14 16" aria-hidden="true"><path d="M1 1 13 8 1 15z" fill="currentColor"/></svg></span></a>
+<a class="film-card" href="https://kinescope.io/aDmkWMLsT7p6LMq8LTTcMa" data-video-id="aDmkWMLsT7p6LMq8LTTcMa" aria-label="Смотреть «Морской торговый порт Лавна»"><div class="project-sprite sprite-04 film-card-sprite" role="img" aria-label="Грузовое судно и буксиры в порту Лавна"></div><div class="film-copy"><span class="index">04</span><h2>Морской торговый порт «Лавна»</h2><p>«Центр актуальной документалистики»</p></div><span class="card-play"><svg viewBox="0 0 14 16" aria-hidden="true"><path d="M1 1 13 8 1 15z" fill="currentColor"/></svg></span></a>
+<a class="film-card" href="https://kinescope.io/48qYQTBegK42gia42m4dJe" data-video-id="48qYQTBegK42gia42m4dJe" aria-label="Смотреть GARAGE FEST «Игора Драйв»"><div class="project-sprite sprite-05 film-card-sprite" role="img" aria-label="Посетитель у гоночного VR-симулятора с логотипом ВТБ"></div><div class="film-copy"><span class="index">05</span><h2>GARAGE FEST «Игора Драйв»</h2><p>«Frame bureau»</p></div><span class="card-play"><svg viewBox="0 0 14 16" aria-hidden="true"><path d="M1 1 13 8 1 15z" fill="currentColor"/></svg></span></a>
 </section>
-<section class="image-films" aria-labelledby="image-films-title"><div class="section-heading"><h2 id="image-films-title">Имиджевые<br>ролики</h2><p>Три музейных проекта</p></div><a class="image-film-teaser" href="image-films.html" aria-label="Открыть раздел Имиджевые ролики"><span class="image-film-teaser-copy">Имиджевые ролики →<span>Три музейных проекта</span></span><div class="project-sprite sprite-06 teaser-sprite" role="img" aria-label="Портрет художника в музейной экспозиции"></div></a><div class="image-film-grid">
-<a class="image-film-card" href="https://disk.yandex.ru/d/xrVBf1Rbx0K39w/AH%20Brodsky%20v01.mp4" target="_blank" rel="noopener noreferrer"><div class="project-sprite sprite-06 image-film-sprite" role="img" aria-label="Портрет художника в музее-квартире И. И. Бродского"></div><span class="image-film-meta"><span class="image-film-num">01</span><span><span class="image-film-name">Музей-квартира И. И. Бродского</span><span class="image-film-detail">Имиджевый ролик</span></span><span class="image-film-arrow">↗</span></span></a>
-<a class="image-film-card" href="https://disk.yandex.ru/d/xrVBf1Rbx0K39w/AH%20Kuingi%20v01%20cc.mp4" target="_blank" rel="noopener noreferrer"><div class="project-sprite sprite-07 image-film-sprite" role="img" aria-label="Интерьер музея-квартиры А. И. Куинджи"></div><span class="image-film-meta"><span class="image-film-num">02</span><span><span class="image-film-name">Музей-квартира А. И. Куинджи</span><span class="image-film-detail">Имиджевый ролик</span></span><span class="image-film-arrow">↗</span></span></a>
-<a class="image-film-card" href="https://disk.yandex.ru/d/xrVBf1Rbx0K39w/MAX%20Chistyakov%20Mussorgsky.mov" target="_blank" rel="noopener noreferrer"><div class="project-sprite sprite-08 image-film-sprite" role="img" aria-label="Картина на мольберте в доме-музее П. П. Чистякова"></div><span class="image-film-meta"><span class="image-film-num">03</span><span><span class="image-film-name">Дом-музей П. П. Чистякова</span><span class="image-film-detail">Имиджевый ролик</span></span><span class="image-film-arrow">↗</span></span></a>
+<section class="image-films" aria-labelledby="image-films-title"><div class="section-heading"><h2 id="image-films-title">Имиджевые<br>ролики</h2></div><a class="image-film-teaser" href="image-films.html" aria-label="Открыть раздел Имиджевые ролики"><span class="image-film-teaser-copy">Имиджевые ролики →</span><div class="project-sprite sprite-06 teaser-sprite" role="img" aria-label="Портрет художника в музейной экспозиции"></div></a><div class="image-film-grid">
+<a class="image-film-card" href="https://kinescope.io/oCtieubbN6AmHytFLy9CKD" data-video-id="oCtieubbN6AmHytFLy9CKD"><div class="project-sprite sprite-06 image-film-sprite" role="img" aria-label="Портрет художника в музее-квартире И. И. Бродского"></div><span class="image-film-meta"><span class="image-film-num">01</span><span><span class="image-film-name">Музей-квартира И.&nbsp;И.&nbsp;Бродского</span></span><span class="image-film-arrow">↗</span></span></a>
+<a class="image-film-card" href="https://kinescope.io/0q32btNRyfhryGFLvM1BCM" data-video-id="0q32btNRyfhryGFLvM1BCM"><div class="project-sprite sprite-07 image-film-sprite" role="img" aria-label="Интерьер музея-квартиры А. И. Куинджи"></div><span class="image-film-meta"><span class="image-film-num">02</span><span><span class="image-film-name">Музей-квартира А.&nbsp;И.&nbsp;Куинджи</span></span><span class="image-film-arrow">↗</span></span></a>
+<a class="image-film-card" href="https://kinescope.io/jSLosvV3WrDQZmgB4eUJD1" data-video-id="jSLosvV3WrDQZmgB4eUJD1"><div class="project-sprite sprite-08 image-film-sprite" role="img" aria-label="Картина на мольберте в доме-музее П. П. Чистякова"></div><span class="image-film-meta"><span class="image-film-num">03</span><span><span class="image-film-name">Дом-музей П.&nbsp;П.&nbsp;Чистякова</span></span><span class="image-film-arrow">↗</span></span></a>
 </div></section>
-</main><footer class="footer"><span>Мария Волкова · Портфолио</span><a href="other-projects.html">Другие проекты ↗</a></footer></div></body></html>
+</main><footer class="footer"><span>Мария Волкова · Портфолио</span><a href="other-projects.html">Другие проекты ↗</a></footer></div>
+<div class="video-modal" id="video-modal" role="dialog" aria-modal="true" aria-label="Просмотр проекта" aria-hidden="true" tabindex="-1">
+  <div class="video-dialog">
+    <button class="video-modal-close" id="video-modal-close" type="button" aria-label="Закрыть видео">×</button>
+    <div class="video-frame"><iframe id="video-frame" title="Видео проекта" loading="lazy" allow="autoplay; fullscreen; picture-in-picture; encrypted-media; gyroscope; accelerometer; clipboard-write; screen-wake-lock;" allowfullscreen></iframe></div>
+  </div>
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const modal = document.getElementById("video-modal");
+  const frame = document.getElementById("video-frame");
+  const closeButton = document.getElementById("video-modal-close");
+  if (!modal || !frame || !closeButton) return;
+  let lastTrigger = null;
+  function closeVideo() {
+    modal.classList.remove("is-open");
+    modal.setAttribute("aria-hidden", "true");
+    document.body.classList.remove("video-open");
+    frame.removeAttribute("src");
+    if (lastTrigger) lastTrigger.focus();
+  }
+  document.querySelectorAll("[data-video-id]").forEach(function (trigger) {
+    trigger.addEventListener("click", function (event) {
+      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      lastTrigger = trigger;
+      frame.src = "https://kinescope.io/embed/" + encodeURIComponent(trigger.dataset.videoId) + "?preload=0&autoplay=1";
+      modal.classList.add("is-open");
+      modal.setAttribute("aria-hidden", "false");
+      document.body.classList.add("video-open");
+      closeButton.focus();
+    });
+  });
+  closeButton.addEventListener("click", closeVideo);
+  modal.addEventListener("click", function (event) {
+    if (event.target === modal) closeVideo();
+  });
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape" && modal.classList.contains("is-open")) closeVideo();
+  });
+});
+</script>
+
+</body></html>
