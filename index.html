@@ -127,6 +127,14 @@ body.video-open{overflow:hidden}
   .film-copy h2{font-size:18px}
   .film-copy p{font-size:8px}
 }
+
+/* Desktop hero: compact enough to reveal the first two project cards */
+@media(min-width:761px){
+  .hero{min-height:clamp(410px,28vw,440px)}
+}
+@media(min-width:1500px){
+  .hero{min-height:440px}
+}
 </style></head>
 <body><div class="site">
 <header class="topbar"><div class="identity" aria-label="Мария Волкова — Портфолио"><span class="identity-name">Мария Волкова</span><span class="identity-rule" aria-hidden="true"></span><span class="identity-title">Портфолио</span></div><a class="other-link" href="other-projects.html">Другие проекты <svg viewBox="0 0 26 15" aria-hidden="true"><path d="M1 7.5h23M17 1l7 6.5-7 6.5"/></svg></a></header>
