@@ -31,6 +31,9 @@ jobs:
           test -s public/image-films.html
           test -d public/assets/desktop
           test -d public/assets/mobile
+          cp index.html other-projects.html image-films.html public/
+          mkdir -p public/assets
+          cp assets/kuindzhi-room.webp assets/erarta-labels.webp public/assets/
           touch public/.nojekyll
           echo "Site files ready:"
           find public -maxdepth 2 -type f | sort | head -80
