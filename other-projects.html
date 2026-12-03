@@ -73,6 +73,30 @@ body.video-open{overflow:hidden}
 .sub-card:hover .watch{background:#f6f1e8;color:#0d352e;border-color:#f6f1e8}
 @media(max-width:760px){.sub-card .watch{min-height:32px;margin-top:14px;padding:0 13px;font-size:10px}}
 
+
+/* Slightly more compact project cards on desktop and mobile */
+.sub-grid{
+  width:min(100%,1440px);
+  margin-inline:auto;
+  column-gap:16px;
+  row-gap:16px;
+}
+.sub-card .sub-picture{aspect-ratio:1.9/1}
+.sub-card-copy{padding:18px}
+.sub-card-number{font-size:12px}
+.sub-card h2{font-size:clamp(21px,2.1vw,30px);margin-top:9px}
+.sub-card p{font-size:11px;margin-top:7px}
+.sub-card .watch{min-height:33px;margin-top:13px;padding-inline:13px;font-size:10px}
+@media(max-width:760px){
+  .sub-grid{width:min(100%,520px);row-gap:10px}
+  .sub-card .sub-picture{aspect-ratio:1.95/1}
+  .sub-card-copy{padding:12px}
+  .sub-card-number{font-size:11px}
+  .sub-card h2{font-size:clamp(19px,5.1vw,23px);margin-top:7px}
+  .sub-card p{font-size:10px;margin-top:5px}
+  .sub-card .watch{min-height:30px;margin-top:11px;padding-inline:12px;font-size:10px}
+}
+
 </style></head><body><main class="subpage"><nav class="subpage-head"><span class="identity-name">Мария Волкова · Портфолио</span><a class="back-link" href="index.html">← На главную</a></nav><header class="page-title"><h1>Другие проекты</h1></header><section class="sub-grid">
 <a class="sub-card" href="https://kinescope.io/5uPzRdGGHUby8i2DJUJHnu" data-video-id="5uPzRdGGHUby8i2DJUJHnu"><div class="project-sprite sprite-09 sub-picture" role="img" aria-label="Заставка фестиваля «Пенаты Jazz»"></div><div class="sub-card-copy"><span class="sub-card-number">01</span><h2>«Пенаты Jazz»</h2><p>Музей Академии художеств</p><span class="watch">Смотреть</span></div></a>
 <a class="sub-card" href="https://kinescope.io/nijGVNzp4HhbpZVCWGBpjB" data-video-id="nijGVNzp4HhbpZVCWGBpjB"><div class="project-sprite sprite-10 sub-picture" role="img" aria-label="Выставочные стенды с этикетками проекта «Охлаждённое до совершенства»"></div><div class="sub-card-copy"><span class="sub-card-number">02</span><h2>«Охлаждённое до совершенства»</h2><p>Frame Bureau</p><span class="watch">Смотреть</span></div></a>
